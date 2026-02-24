@@ -1,0 +1,41 @@
+{
+    "landmarks": {
+        "sellion": 168,    
+        "zigion_sx": 234,
+        "zigion_dx": 454,
+        "endocanthion_sx": 133,
+        "endocanthion_dx": 362,
+        "exocanthion_sx": 33,
+        "exocanthion_dx": 263,
+        "pronasale": 4,
+        "alare_sx": 64,
+        "alare_dx": 294,
+        "labiale_superiore": 0,
+        "labiale_inferiore": 17,
+        "chellion_sx": 61,
+        "chellion_dx": 291,
+        "gonion_sx": 172,
+        "gonion_dx": 397,
+        "sublabiale": 200,
+        "subnasale": 2,
+        "pogonion": 199
+    },
+    "distances":{
+        "alsx-chsx": 0,
+        "sn-ls": 0,
+        "alsx-ls": 0,
+        "pg-li": 0,
+        "pg-chsx": 0,
+        "se-chsx": 0,
+        "ensx-chsx": 0,
+        "ensx-se": 0,
+        "ensx-exsx": 0,
+        "se-prn": 0,
+        "se-alsx": 0,
+        "prn-alsx": 0,
+        "ensx-alsx": 0,
+        "prn-sn": 0,
+        "alsx-sn": 0,
+        "ensx-prn": 0
+    }
+}
